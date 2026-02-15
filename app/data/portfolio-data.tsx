@@ -55,7 +55,7 @@ export const skillsData = [
   { name: "Stripe", image: "/skills/stripe.png" },
   { name: "Docker", image: "/skills/Docker.png" },
   { name: "Redis", image: "/skills/Redis.png" },
-  { name: "CI/CD (GitHub Actions)", image: "/skills/Github Actions.png" },
+  { name: "CI/CD (GitHub Actions)", image: "/skills/ci-cd.png" },
   { name: "SOLID Principles", image: "/skills/Solid-principles.png" },
   { name: "AWS (EC2, S3)", image: "/skills/AWS.png" },
 ];
