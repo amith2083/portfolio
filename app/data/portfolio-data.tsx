@@ -64,7 +64,7 @@ export const skillsData = [
 // Projects
 export const projectsData = [
   {
-    name: "Educational Platform",
+    name: "AI-Powered Learning Management System",
     description:
       "Full-featured Educational Platform with course management and progress tracking.",
     github: "https://github.com/amith2083/LMS-Backend",
