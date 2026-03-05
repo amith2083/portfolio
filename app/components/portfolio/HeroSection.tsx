@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { heroIcons } from "@/app/data/portfolio-data";
 import { ArrowDown } from "lucide-react";
 import profilePic from "@/app/assets/profilePic.jpg";
+import ParticleField from "./ParticleField";
 
 const HeroSection = () => {
   return (
@@ -11,6 +12,7 @@ const HeroSection = () => {
   id="home"
   className="min-h-screen flex items-center relative overflow-hidden pt-24"
 >
+   <ParticleField /> 
   <div className="max-w-6xl mx-auto px-6 w-full">
     <div className="grid md:grid-cols-2 gap-16 items-center">
 
