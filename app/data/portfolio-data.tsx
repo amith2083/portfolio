@@ -69,6 +69,7 @@ export const projectsData = [
       "Full-featured Educational Platform with course management and progress tracking.",
     github: "https://github.com/amith2083/LMS-Backend",
  demo: "https://skillseedlms.vercel.app/",
+ youtube: "https://www.youtube.com/watch?v=-mKrRHHC-zk",
   image: "/projects/lms.png",
     tech: ["TypeScript", "NodeJs", "MongoDB", "NextJs", "TanStack Query"],
   },

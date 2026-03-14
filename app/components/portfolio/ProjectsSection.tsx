@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { projectsData, projectsButton } from "@/app/data/portfolio-data";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Github, Youtube } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import Image from "next/image";
 
@@ -54,6 +54,17 @@ const ProjectCard = ({ data, index }: { data: typeof projectsData[0]; index: num
               <ExternalLink className="w-4 h-4" />
             </a>
           )}
+      {data.youtube && (
+  <a
+    href={data.youtube}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-8 h-8 rounded-lg bg-red-500 flex items-center justify-center text-white hover:bg-red-600 hover:scale-110 transition-all duration-200 shadow-md"
+    title="Watch Project Explanation"
+  >
+    <Youtube className="w-4 h-4" />
+  </a>
+)}
         </div>
       </div>
 
